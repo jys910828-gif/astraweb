@@ -34,7 +34,7 @@
       [".team-title h1", "ASTRA의 한 접시는<br />두 셰프의 감각에서 시작됩니다.", "One Plate at ASTRA<br />Begins with Two Chefs’ Senses.", true],
       [".team-title span", "익숙한 재료에 새로운 향과 질감을 더해, 편안하지만 선명한 아시안 퓨전 다이닝을 완성합니다.", "By adding new aromas and textures to familiar ingredients, we create Asian fusion dining that feels comfortable yet vivid."],
       [".team-profile:nth-child(1) .chef-bio", "정통 이탈리안 조리법을 바탕으로 동양적인 향과 깊은 감칠맛을 더합니다. 파스타와 리조또의 기본기를 단단히 지키면서 ASTRA만의 편안한 아시안 퓨전 스타일을 이끕니다.", "Built on classic Italian techniques, he adds Eastern aromas and deep umami. With a strong foundation in pasta and risotto, he leads ASTRA’s relaxed Asian fusion style."],
-      [".team-profile:nth-child(2) .chef-bio", "신선한 제철 재료의 식감과 선명한 플레이팅을 살립니다. 해산물과 채소의 균형, 색감, 마무리의 밀도를 세심하게 다듬어 한 접시의 완성도를 책임집니다.", "She brings out the texture of fresh seasonal ingredients and vivid plating. From seafood and vegetables to color and finishing detail, she refines each plate with care."]
+      [".team-profile:nth-child(2) .chef-bio", "신선한 제철 재료의 식감과 선명한 플레이팅을 살립니다. 식재료의 균형, 색감, 마무리의 밀도를 세심하게 다듬어 한 접시의 완성도를 책임집니다.", "She brings out the texture of fresh seasonal ingredients and vivid plating. From ingredients to color and finishing detail, she refines each plate with care."]
     ],
     "astra-store.html": [
       [".store-hero-detail span", "도심 한가운데, 별빛이 머무는 자리", "A place where starlight stays in the heart of the city"],
