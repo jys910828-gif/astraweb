@@ -6,6 +6,14 @@
     <title>Menu | ASTRA</title>
     <link rel="icon" type="image/png" href="logo-outline.png" />
     <link rel="stylesheet" href="astra.css" />
+    <style>
+      .menu-wall figure.menu-text-card { background:#faf7f3; border:1px solid #e9ded2; padding:1rem 1.25rem; min-height:0; }
+      .menu-wall .menu-text-card figcaption { padding:0; }
+      .menu-wall .menu-text-note { display:block; margin-top:.5rem; line-height:1.5; color:#5c4940; }
+      .menu-wall figure[hidden] { display:none !important; }
+      .menu-categories { flex-wrap:wrap; }
+      @media(max-width:767px){.menu-categories { flex-wrap:nowrap; justify-content:flex-start; overflow-x:auto; }.menu-categories button{flex:none;}}
+    </style>
   </head>
   <body>
     <header class="bobi-header light">
@@ -29,29 +37,74 @@
         <button type="button" class="is-active" data-filter="all">ALL</button>
         <button type="button" data-filter="starter">STARTER</button>
         <button type="button" data-filter="pasta">PASTA</button>
-        <button type="button" data-filter="risotto">RISOTTO</button>
+        <button type="button" data-filter="risotto">RICE &amp; RISOTTO</button>
         <button type="button" data-filter="pizza">PIZZA</button>
         <button type="button" data-filter="main">MAIN</button>
+        <button type="button" data-filter="lunch" data-ko="평일 런치" data-en="WEEKDAY LUNCH">평일 런치</button>
+        <button type="button" data-filter="set" data-ko="세트" data-en="SETS">세트</button>
+        <button type="button" data-filter="share" data-ko="쉐어디시" data-en="SHARE">쉐어디시</button>
+        <button type="button" data-filter="soda" data-ko="탄산·에이드" data-en="SODA &amp; ADE">탄산·에이드</button>
+        <button type="button" data-filter="cafe" data-ko="카페" data-en="CAFÉ">카페</button>
+        <button type="button" data-filter="dessert" data-ko="디저트" data-en="DESSERT">디저트</button>
       </div>
       <section class="menu-wall">
         <figure data-category="pasta"><img src="메뉴사진/안키모 라구 파스타.PNG" alt="안키모 라구 파스타" /><figcaption><strong data-ko="안키모 라구 파스타" data-en="Ankimo Ragu Pasta">안키모 라구 파스타</strong><span class="menu-price">₩28,900</span></figcaption></figure>
-        <figure data-category="pasta"><img src="메뉴사진/문어 파스타(리가토니).PNG" alt="문어 파스타" /><figcaption><strong data-ko="문어 파스타" data-en="Octopus Rigatoni Pasta">문어 파스타</strong><span class="menu-price">₩28,900</span></figcaption></figure>
+        <figure data-category="pasta"><img src="메뉴사진/문어 파스타(리가토니).PNG" alt="문어 파스타 (리가토니)" /><figcaption><strong data-ko="문어 파스타 (리가토니)" data-en="Octopus Rigatoni Pasta">문어 파스타 (리가토니)</strong><span class="menu-price">₩28,900</span></figcaption></figure>
         <figure data-category="risotto"><img src="메뉴사진/들기름 미역 리조또.PNG" alt="들기름 미역 리조또" /><figcaption><strong data-ko="들기름 미역 리조또" data-en="Perilla Seaweed Risotto">들기름 미역 리조또</strong><span class="menu-price">₩27,900</span></figcaption></figure>
         <figure data-category="main"><img src="메뉴사진/부야베스.PNG" alt="부야베스" /><figcaption><strong data-ko="부야베스" data-en="Bouillabaisse">부야베스</strong><span class="menu-price">₩23,900</span></figcaption></figure>
         <figure data-category="starter"><img src="메뉴사진/참숯 아스파라거스 오픈토스트.PNG" alt="참숯 아스파라거스 오픈토스트" /><figcaption><strong data-ko="참숯 아스파라거스 오픈토스트" data-en="Charcoal Asparagus Open Toast">참숯 아스파라거스 오픈토스트</strong><span class="menu-price">₩17,900</span></figcaption></figure>
         <figure data-category="starter"><img src="메뉴사진/니스 샐러드.PNG" alt="니스 샐러드" /><figcaption><strong data-ko="니스 샐러드" data-en="Niçoise Salad">니스 샐러드</strong><span class="menu-price">₩18,900</span></figcaption></figure>
-        <figure data-category="pasta"><img src="메뉴사진/해산물 오일파스타.PNG" alt="해산물 오일파스타" /><figcaption><strong data-ko="해산물 오일파스타" data-en="Seafood Oil Pasta">해산물 오일파스타</strong><span class="menu-price">₩24,900</span></figcaption></figure>
+        <figure data-category="pasta"><img src="메뉴사진/해산물 오일파스타.PNG" alt="해산물 오일 파스타" /><figcaption><strong data-ko="해산물 오일 파스타" data-en="Seafood Oil Pasta">해산물 오일 파스타</strong><span class="menu-price">₩24,900</span></figcaption></figure>
         <figure data-category="risotto"><img src="메뉴사진/고시히카리 김치볶음밥.PNG" alt="고시히카리 김치볶음밥" /><figcaption><strong data-ko="고시히카리 김치볶음밥" data-en="Koshihikari Kimchi Fried Rice">고시히카리 김치볶음밥</strong><span class="menu-price">₩19,900</span></figcaption></figure>
-        <figure data-category="starter"><img src="메뉴사진/고추장바질크림 알배추스테이크.PNG" alt="고추장바질크림 알배추스테이크" /><figcaption><strong data-ko="고추장 바질크림 알배추 스테이크" data-en="Cabbage Steak with Gochujang Basil Cream">고추장 바질크림 알배추 스테이크</strong><span class="menu-price">₩17,900</span></figcaption></figure>
-        <figure data-category="main"><img src="메뉴사진/삼계 콩피.PNG" alt="삼계 콩피" /><figcaption><strong data-ko="삼계 콩피" data-en="Samgye Confit">삼계 콩피</strong><span class="menu-price">₩24,900</span></figcaption></figure>
+        <figure data-category="starter"><img src="메뉴사진/고추장바질크림 알배추스테이크.PNG" alt="고추장 바질 크림 알배추 스테이크" /><figcaption><strong data-ko="고추장 바질 크림 알배추 스테이크" data-en="Cabbage Steak with Gochujang Basil Cream">고추장 바질 크림 알배추 스테이크</strong><span class="menu-price">₩17,900</span></figcaption></figure>
+        <figure data-category="share"><img src="메뉴사진/삼계 콩피.PNG" alt="삼계 콩피" /><figcaption><strong data-ko="삼계 콩피" data-en="Samgye Confit">삼계 콩피</strong><span class="menu-price">₩24,900</span></figcaption></figure>
         <figure data-category="pasta"><img src="메뉴사진/수제잠봉 크림파스타.PNG" alt="수제잠봉 크림파스타" /><figcaption><strong data-ko="수제잠봉 크림파스타" data-en="House Jambon Cream Pasta">수제잠봉 크림파스타</strong><span class="menu-price">₩24,900</span></figcaption></figure>
         <figure data-category="pasta"><img src="메뉴사진/토마토 라구 파스타.PNG" alt="토마토 라구 파스타" /><figcaption><strong data-ko="토마토 라구 파스타" data-en="Tomato Ragu Pasta">토마토 라구 파스타</strong><span class="menu-price">₩24,900</span></figcaption></figure>
-        <figure data-category="main"><img src="메뉴사진/해산물 떡볶이.PNG" alt="해산물 떡볶이" /><figcaption><strong data-ko="해산물 떡볶이" data-en="Seafood Tteokbokki">해산물 떡볶이</strong><span class="menu-price">₩28,900</span></figcaption></figure>
-        <figure data-category="pizza"><img src="메뉴사진/마르게리타.PNG" alt="마르게리타" /><figcaption><strong data-ko="마르게리타 피자" data-en="Margherita Pizza">마르게리타 피자</strong><span class="menu-price">₩24,900</span></figcaption></figure>
-        <figure data-category="risotto"><img src="메뉴사진/제철 솥밥.PNG" alt="제철 솥밥" /><figcaption><strong data-ko="제철 솥밥" data-en="Seasonal Pot Rice">제철 솥밥</strong><span class="menu-price">₩19,900</span></figcaption></figure>
-        <figure data-category="pizza"><img src="메뉴사진/트러플 비스포크피자.PNG" alt="트러플 비스포크 피자" /><figcaption><strong data-ko="트러플 비스포크 피자" data-en="Truffle Bespoke Pizza">트러플 비스포크 피자</strong><span class="menu-price">₩25,900</span></figcaption></figure>
-        <figure data-category="pizza"><img src="메뉴사진/프레쉬 잠봉 피자.PNG" alt="프레쉬 잠봉 피자" /><figcaption><strong data-ko="프레쉬 잠봉 피자" data-en="Fresh Jambon Pizza">프레쉬 잠봉 피자</strong><span class="menu-price">₩25,900</span></figcaption></figure>
+        <figure data-category="share"><img src="메뉴사진/해산물 떡볶이.PNG" alt="해산물 떡볶이" /><figcaption><strong data-ko="해산물 떡볶이" data-en="Seafood Tteokbokki">해산물 떡볶이</strong><span class="menu-price">₩24,900</span></figcaption></figure>
+        <figure data-category="pizza"><img src="메뉴사진/마르게리타.PNG" alt="마르게리따 피자" /><figcaption><strong data-ko="마르게리따 피자" data-en="Margherita Pizza">마르게리따 피자</strong><span class="menu-price">₩24,900</span></figcaption></figure>
+        <figure data-category="risotto"><img src="메뉴사진/제철 솥밥.PNG" alt="제철 생선 솥밥" /><figcaption><strong data-ko="제철 생선 솥밥" data-en="Seasonal Fish Pot Rice">제철 생선 솥밥</strong><span class="menu-price">₩19,900</span></figcaption></figure>
+        <figure data-category="pizza"><img src="메뉴사진/트러플 비스포크피자.PNG" alt="트러플 비스마르크 피자" /><figcaption><strong data-ko="트러플 비스마르크 피자" data-en="Truffle Bismarck Pizza">트러플 비스마르크 피자</strong><span class="menu-price">₩25,900</span></figcaption></figure>
+        <figure data-category="pizza"><img src="메뉴사진/프레쉬 잠봉 피자.PNG" alt="프레쉬 잠봉 피자" /><figcaption><strong data-ko="프레쉬 잠봉 피자" data-en="Fresh Jambon Pizza">프레쉬 잠봉 피자</strong><span class="menu-price">₩26,900</span></figcaption></figure>
         <figure data-category="main"><img src="메뉴사진/홍새우 빠삐요뜨.PNG" alt="홍새우 빠삐요뜨" /><figcaption><strong data-ko="홍새우 빠삐요뜨" data-en="Red Shrimp Papillote">홍새우 빠삐요뜨</strong><span class="menu-price">₩37,900</span></figcaption></figure>
+        <figure data-category="main"><img src="메뉴사진/와규 보섭살 스테이크.PNG" alt="와규 보섭살 스테이크" loading="lazy" /><figcaption><strong data-ko="와규 보섭살 스테이크" data-en="Wagyu Rump Steak">와규 보섭살 스테이크</strong><span class="menu-price">₩74,900</span></figcaption></figure>
+        <figure data-category="main"><img src="메뉴사진/이베리코 스테이크.PNG" alt="이베리코 스테이크" loading="lazy" /><figcaption><strong data-ko="이베리코 스테이크" data-en="Iberico Steak">이베리코 스테이크</strong><span class="menu-price">₩57,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="starter"><figcaption><strong data-ko="셰프 수제뇨끼 [일일한정]" data-en="Chef’s Handmade Gnocchi (Limited Daily)">셰프 수제뇨끼 [일일한정]</strong><span class="menu-price">₩14,900</span><small class="menu-text-note" data-ko="트러플·단호박·대파크림 중 선택" data-en="Choice of truffle, pumpkin or scallion cream">트러플·단호박·대파크림 중 선택</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="starter"><figcaption><strong data-ko="바질 코코넛 관자" data-en="Basil Coconut Scallops">바질 코코넛 관자</strong><span class="menu-price">₩25,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="pasta"><figcaption><strong data-ko="부라타 치즈 뽀모도로" data-en="Burrata Pomodoro">부라타 치즈 뽀모도로</strong><span class="menu-price">₩22,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="pasta"><figcaption><strong data-ko="베이컨 크림 파스타" data-en="Bacon Cream Pasta">베이컨 크림 파스타</strong><span class="menu-price">₩22,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="pasta"><figcaption><strong data-ko="트러플 파케리" data-en="Truffle Paccheri">트러플 파케리</strong><span class="menu-price">₩29,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="lunch"><figcaption><strong data-ko="부라타 치즈 뽀모도로 (평일 런치 특가)" data-en="Burrata Pomodoro (Weekday Lunch)">부라타 치즈 뽀모도로 (평일 런치 특가)</strong><span class="menu-price">₩17,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="lunch"><figcaption><strong data-ko="베이컨 크림 파스타 (평일 런치 특가)" data-en="Bacon Cream Pasta (Weekday Lunch)">베이컨 크림 파스타 (평일 런치 특가)</strong><span class="menu-price">₩17,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="lunch"><figcaption><strong data-ko="화이트 오리라구 파스타 (평일 런치)" data-en="White Duck Ragu Pasta (Weekday Lunch)">화이트 오리라구 파스타 (평일 런치)</strong><span class="menu-price">₩17,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="lunch"><figcaption><strong data-ko="이치방 파스타 (평일 런치)" data-en="Ichiban Pasta (Weekday Lunch)">이치방 파스타 (평일 런치)</strong><span class="menu-price">₩17,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="set"><figcaption><strong data-ko="ASTRA 시그니처 A세트" data-en="ASTRA Signature Set A">ASTRA 시그니처 A세트</strong><span class="menu-price">₩57,800</span><small class="menu-text-note" data-ko="고시히카리 김치볶음밥 · 해산물 오일 파스타 · 에이드 2잔" data-en="Koshihikari kimchi fried rice · seafood oil pasta · two ades">고시히카리 김치볶음밥 · 해산물 오일 파스타 · 에이드 2잔</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="set"><figcaption><strong data-ko="ASTRA 시그니처 B 세트" data-en="ASTRA Signature Set B">ASTRA 시그니처 B 세트</strong><span class="menu-price">₩63,800</span><small class="menu-text-note" data-ko="비스마르크 피자 · 해산물 오일 파스타 · 에이드 2잔" data-en="Bismarck pizza · seafood oil pasta · two ades">비스마르크 피자 · 해산물 오일 파스타 · 에이드 2잔</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="set"><figcaption><strong data-ko="ASTRA 스페셜 스테이크 세트" data-en="ASTRA Special Steak Set">ASTRA 스페셜 스테이크 세트</strong><span class="menu-price">₩112,800</span><small class="menu-text-note" data-ko="와규 보섭살 스테이크 · 해산물 오일 파스타 · 에이드 2잔" data-en="Wagyu rump steak · seafood oil pasta · two ades">와규 보섭살 스테이크 · 해산물 오일 파스타 · 에이드 2잔</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="코카콜라" data-en="Coca-Cola">코카콜라</strong><span class="menu-price">₩3,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="코카콜라 제로" data-en="Coca-Cola Zero">코카콜라 제로</strong><span class="menu-price">₩3,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="스프라이트" data-en="Sprite">스프라이트</strong><span class="menu-price">₩3,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="스프라이트 제로" data-en="Sprite Zero">스프라이트 제로</strong><span class="menu-price">₩3,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="환타 파인애플" data-en="Fanta Pineapple">환타 파인애플</strong><span class="menu-price">₩3,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="산펠레그리노" data-en="San Pellegrino">산펠레그리노</strong><span class="menu-price">₩4,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="레몬 에이드" data-en="Lemon Ade">레몬 에이드</strong><span class="menu-price">₩8,000</span><small class="menu-text-note" data-ko="탄산음료 리필 가능" data-en="Soft drink refills available">탄산음료 리필 가능</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="한라봉 에이드" data-en="Hallabong Ade">한라봉 에이드</strong><span class="menu-price">₩8,000</span><small class="menu-text-note" data-ko="탄산음료 리필 가능" data-en="Soft drink refills available">탄산음료 리필 가능</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="샤인머스켓 에이드" data-en="Shine Muscat Ade">샤인머스켓 에이드</strong><span class="menu-price">₩8,000</span><small class="menu-text-note" data-ko="탄산음료 리필 가능" data-en="Soft drink refills available">탄산음료 리필 가능</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="soda"><figcaption><strong data-ko="허니자몽 에이드" data-en="Honey Grapefruit Ade">허니자몽 에이드</strong><span class="menu-price">₩8,000</span><small class="menu-text-note" data-ko="탄산음료 리필 가능" data-en="Soft drink refills available">탄산음료 리필 가능</small></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="ASTRA 아메리카노" data-en="ASTRA Americano">ASTRA 아메리카노</strong><span class="menu-price">₩5,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="에어로카노" data-en="Aerocano">에어로카노</strong><span class="menu-price">₩5,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="카페라떼" data-en="Caffè Latte">카페라떼</strong><span class="menu-price">₩6,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="카푸치노" data-en="Cappuccino">카푸치노</strong><span class="menu-price">₩6,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="수제 바닐라빈 라떼" data-en="House Vanilla Bean Latte">수제 바닐라빈 라떼</strong><span class="menu-price">₩7,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="모카라떼" data-en="Mocha Latte">모카라떼</strong><span class="menu-price">₩7,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="카라멜 마끼아또" data-en="Caramel Macchiato">카라멜 마끼아또</strong><span class="menu-price">₩7,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="cafe"><figcaption><strong data-ko="프리미엄 티" data-en="Premium Tea">프리미엄 티</strong><span class="menu-price">₩6,000</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="dessert"><figcaption><strong data-ko="아스트라 시그니처 티라미수" data-en="ASTRA Signature Tiramisu">아스트라 시그니처 티라미수</strong><span class="menu-price">₩19,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="dessert"><figcaption><strong data-ko="베리믹스 크로플 플래터" data-en="Mixed Berry Croffle Platter">베리믹스 크로플 플래터</strong><span class="menu-price">₩18,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="dessert"><figcaption><strong data-ko="프렌치초코 큐브케이크" data-en="French Chocolate Cube Cake">프렌치초코 큐브케이크</strong><span class="menu-price">₩12,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="dessert"><figcaption><strong data-ko="쁘띠 아스트라 티라미수" data-en="Petite ASTRA Tiramisu">쁘띠 아스트라 티라미수</strong><span class="menu-price">₩11,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="dessert"><figcaption><strong data-ko="다크말차 롤케이크" data-en="Dark Matcha Roll Cake">다크말차 롤케이크</strong><span class="menu-price">₩10,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="dessert"><figcaption><strong data-ko="시트러스 가든 소르베" data-en="Citrus Garden Sorbet">시트러스 가든 소르베</strong><span class="menu-price">₩7,900</span></figcaption></figure>
+        <figure class="menu-text-card" data-category="dessert"><figcaption><strong data-ko="베리 피칸 크레마" data-en="Berry Pecan Crema">베리 피칸 크레마</strong><span class="menu-price">₩5,900</span></figcaption></figure>
       </section>
     </main>
     <script>
