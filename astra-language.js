@@ -4,12 +4,12 @@
 
   const pageTranslations = {
     "index.html": [
-      [".hero-panel h1", "<span class=\"hero-title-line\">별빛이 머무는 공간,</span><br /><span class=\"hero-title-line\">하루의 모든 순간을 특별하게</span>", "<span class=\"hero-title-line\">A Space Where Starlight Stays,</span><br /><span class=\"hero-title-line\">Making Every Moment Special</span>", true],
+      [".hero-panel h1", "<span class=\"hero-title-line\">아스트라 다이닝 라운지</span><br /><span class=\"hero-title-line\">신논현·강남역 아시안 퓨전 다이닝</span>", "<span class=\"hero-title-line\">ASTRA DINING LOUNGE</span><br /><span class=\"hero-title-line\">Asian Fusion Dining in Gangnam</span>", true],
       [".hero-description", "감각적인 공간과 섬세한 요리가 함께하는<br />강남의 다이닝 라운지", "A dining lounge in Gangnam<br />where refined cuisine meets an elegant space", true],
       [".hero-button-primary", "예약하기", "Reservation"],
       [".hero-button-secondary", "메뉴 보기", "View Menu"],
       [".home-about-copy h2", "도심의 소란이<br />한 걸음 물러나는 자리", "Where the Noise of the City<br />Takes a Step Back", true],
-      [".home-about-copy > p:not(.home-eyebrow)", "문을 여는 순간, 강남의 빠른 템포가 잠시 멈춥니다. 탁 트인 공간과 별빛처럼 은은한 조명, 그리고 한 접시의 진심. ASTRA는 바쁜 하루 끝에 조용히 빛나는 시간을 건넵니다.", "The moment you open the door, Gangnam’s fast tempo slows down. An open space, starlight-like lighting, and sincerity on every plate. ASTRA offers a quietly glowing moment at the end of a busy day."],
+
       [".home-keyword-space strong", "도심의 감각을 담은 여유로운 공간", "A Spacious Setting with an Urban Sense"],
       [".home-keyword-space p", "간결한 선과 탁 트인 110평의 개방감이 어우러진 모던 다이닝 공간. 소중한 식사부터 최대 60명의 프라이빗 이벤트까지, 모임의 크기와 분위기에 맞는 자리를 준비합니다.", "A modern dining space where clean lines meet the openness of 110 pyeong. From intimate meals to private events for up to 60 guests, ASTRA prepares the right setting for every gathering."],
       [".home-keyword-stellar strong", "별빛 아래 완성되는 프리미엄 다이닝", "Premium Dining Completed Under Starlight"],
@@ -48,7 +48,7 @@
       [".location-copy dl div:nth-child(3) dd", "11:30 - 22:00 / 매주 화요일 휴무", "11:30 - 22:00 / Closed every Tuesday"]
     ],
     "astra-reservation.html": [
-      [".reservation-title-one-line", "소중한 모임을 위한 ASTRA의 프라이빗 공간.", "ASTRA’s Private Spaces for Meaningful Gatherings."],
+
       [".reservation-intro-copy", "탁 트인 개방감 속, 별빛처럼 은은하게 머무는 오롯이 우리만의 시간.<br />일반 홀 테이블부터 2~4인의 아늑한 프라이빗룸, 5~10인의 넉넉한 메인룸,<br />그리고 110평 전체의 단독 대관까지 — 모임의 인원과 분위기에 맞춰 자유롭게 선택해보세요.", "A private moment that lingers softly like starlight in an open, spacious setting.<br />Choose freely according to your group and occasion — from regular hall tables to cozy private rooms for 2–4,<br />main rooms for 5–10, or exclusive rental of the entire 110-pyeong space.", true],
       [".reservation-list-heading h2", "모임에 맞는 공간을 선택하세요", "Choose the Space for Your Gathering"],
       [".reservation-room-card:nth-child(1) h2", "일반 홀 테이블", "Dining Hall Table"],
@@ -71,7 +71,7 @@
       [".contact-page dl div:nth-child(2) dt", "전화", "Phone"],
       [".contact-page dl div:nth-child(3) dt", "메일", "Email"],
       [".contact-page dl div:nth-child(5) dt", "운영", "Hours"],
-      [".contact-page dl div:nth-child(5) dd", "11:30 - 22:00 / 매주 화요일 휴무", "11:30 - 22:00 / Closed every Tuesday"]
+
     ]
   };
 
