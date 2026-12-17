@@ -42,7 +42,7 @@
       [".interior-heading p", "ASTRA만의 개방적인 홀과 프라이빗 공간을 소개합니다.", "Explore ASTRA’s open hall and private dining spaces."],
       [".location-copy p", "강남역과 신논현역 사이, ASTRA로 오시는 길을 안내합니다.", "Find your way to ASTRA, located between Gangnam Station and Sinnonhyeon Station."],
       [".location-copy dl div:nth-child(1) dt", "주소", "Address"],
-      [".location-copy dl div:nth-child(1) dd", "서울시 강남구 봉은사로6길 39 아스트라", "39, Bongeunsa-ro 6-gil, Gangnam-gu, Seoul"],
+      [".location-copy dl div:nth-child(1) dd", "서울시 강남구 봉은사로6길 39 지층 아스트라", "B1, 39 Bongeunsa-ro 6-gil, Gangnam-gu, Seoul"],
       [".location-copy dl div:nth-child(2) dt", "전화번호", "Phone"],
       [".location-copy dl div:nth-child(3) dt", "운영시간", "Hours"],
       [".location-copy dl div:nth-child(3) dd", "11:30 - 22:00 / 매주 화요일 휴무", "11:30 - 22:00 / Closed every Tuesday"]
@@ -67,7 +67,7 @@
     "astra-contact.html": [
       [".contact-page h1", "별빛이 머무는 자리에서 만나요", "Meet Us Where Starlight Stays"],
       [".contact-page dl div:nth-child(1) dt", "주소", "Address"],
-      [".contact-page dl div:nth-child(1) dd", "서울시 강남구 봉은사로6길 39 아스트라", "39, Bongeunsa-ro 6-gil, Gangnam-gu, Seoul"],
+      [".contact-page dl div:nth-child(1) dd", "서울시 강남구 봉은사로6길 39 지층 아스트라", "B1, 39 Bongeunsa-ro 6-gil, Gangnam-gu, Seoul"],
       [".contact-page dl div:nth-child(2) dt", "전화", "Phone"],
       [".contact-page dl div:nth-child(3) dt", "메일", "Email"],
       [".contact-page dl div:nth-child(5) dt", "운영", "Hours"],
