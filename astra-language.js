@@ -4,8 +4,8 @@
 
   const pageTranslations = {
     "index.html": [
-      [".hero-panel h1", "<span class=\"hero-title-line\">아스트라 다이닝 라운지</span><br /><span class=\"hero-title-line\">신논현·강남역 아시안 퓨전 다이닝</span>", "<span class=\"hero-title-line\">ASTRA DINING LOUNGE</span><br /><span class=\"hero-title-line\">Asian Fusion Dining in Gangnam</span>", true],
-      [".hero-description", "감각적인 공간과 섬세한 요리가 함께하는<br />강남의 다이닝 라운지", "A dining lounge in Gangnam<br />where refined cuisine meets an elegant space", true],
+      [".hero-panel h1", "<span class=\"hero-title-line\">아스트라 다이닝 라운지</span><span class=\"hero-title-line astra-hero-tagline\">별빛이 머무는 특별한 식사</span>", "<span class=\"hero-title-line\">ASTRA DINING LOUNGE</span><span class=\"hero-title-line astra-hero-tagline\">A special meal beneath the stars</span>", true],
+      [".hero-description", "신논현·강남역 아시안 퓨전 다이닝", "Asian Fusion Dining near Sinnonhyeon & Gangnam", true],
       [".hero-button-primary", "예약하기", "Reservation"],
       [".hero-button-secondary", "메뉴 보기", "View Menu"],
       [".home-about-copy h2", "도심의 소란이<br />한 걸음 물러나는 자리", "Where the Noise of the City<br />Takes a Step Back", true],
@@ -45,7 +45,7 @@
       [".location-copy dl div:nth-child(1) dd", "서울시 강남구 봉은사로6길 39 지층 아스트라", "B1, 39 Bongeunsa-ro 6-gil, Gangnam-gu, Seoul"],
       [".location-copy dl div:nth-child(2) dt", "전화번호", "Phone"],
       [".location-copy dl div:nth-child(3) dt", "운영시간", "Hours"],
-      [".location-copy dl div:nth-child(3) dd", "11:30 - 22:00 / 매주 화요일 휴무", "11:30 - 22:00 / Closed every Tuesday"]
+      [".location-copy dl div:nth-child(3) dd", "일~목 11:30–22:00 · 금·토 11:30–23:00 · 브레이크타임 15:00–16:00", "Sun–Thu 11:30–22:00 · Fri–Sat 11:30–23:00 · Break 15:00–16:00"]
     ],
     "astra-reservation.html": [
 

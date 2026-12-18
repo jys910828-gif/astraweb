@@ -1,0 +1,96 @@
+/* ASTRA reservation conversion improvements — preserve the existing visual system. */
+.home-hero .hero-panel h1{width:100%;font-size:clamp(30px,4.1vw,59px);line-height:1.18;letter-spacing:-.035em;word-break:keep-all}
+.home-hero .hero-title-line{display:block;white-space:normal}
+.home-hero .hero-panel .astra-hero-tagline{font-size:.76em;font-weight:400;line-height:1.36;margin-top:.35em}
+.home-hero .hero-description{margin-top:clamp(14px,2vw,24px);font-size:clamp(15px,1.3vw,20px);word-break:keep-all}
+.home-hero .hero-actions{margin-top:clamp(24px,3vw,40px)}
+.astra-occasions{padding:clamp(42px,7vw,90px) max(24px,6vw);background:#faf7f2;text-align:center}
+.astra-occasions h2,.astra-landing-bottom h2{font-family:"Noto Serif KR",Georgia,serif;font-size:clamp(25px,3.1vw,44px);line-height:1.35;margin:0 0 24px;word-break:keep-all}
+.astra-occasion-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;max-width:1250px;margin:0 auto}
+.astra-occasion-card{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:70px;padding:16px;background:#fff;border:1px solid var(--line);color:var(--ink);text-align:left;text-decoration:none;line-height:1.4;word-break:keep-all}
+.astra-occasion-card strong{font-size:clamp(14px,1.15vw,17px);font-weight:600}
+.astra-occasion-card span{font-size:18px;color:#a36935}
+.astra-occasion-card:hover,.astra-occasion-card:focus-visible{border-color:var(--orange);color:#9c4920}
+.astra-reservation-hero.reservation-hero{min-height:clamp(390px,37vw,570px);background:linear-gradient(90deg,rgba(31,25,22,.83),rgba(31,25,22,.48)),url("인테리어사진/5.JPG") center 46% / cover}
+.astra-reservation-hero .reservation-title-one-line{white-space:normal;word-break:keep-all;font-size:clamp(31px,3.5vw,52px)}
+.astra-reservation-actions,.astra-landing-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+.astra-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 21px;border:1px solid transparent;text-decoration:none;font-size:15px;font-weight:700;line-height:1.35;text-align:center;word-break:keep-all}
+.astra-cta.primary{color:white;background:#b94b16;border-color:#b94b16}
+.astra-cta.primary:hover{background:#963b10;border-color:#963b10}
+.astra-cta.outline{color:white;border-color:rgba(255,255,255,.8);background:rgba(0,0,0,.15)}
+.astra-cta.secondary{color:var(--ink);border-color:#a4937d;background:white}
+.astra-cta.secondary:hover{border-color:#b94b16;color:#983b0f}
+.astra-landing{background:#fff}
+.astra-landing-hero{display:grid;grid-template-columns:1.02fr 1fr;max-width:1440px;margin:auto;min-height:480px}
+.astra-landing-copy{align-self:center;padding:clamp(30px,6vw,86px);min-width:0}
+.astra-landing-kicker{font-size:12px!important;font-weight:700;letter-spacing:.16em;color:#a6532a;text-transform:uppercase;margin:0 0 18px!important}
+.astra-landing-copy h1{font-family:"Noto Serif KR",Georgia,serif;font-size:clamp(29px,3.35vw,50px);line-height:1.3;word-break:keep-all;margin:0 0 20px;color:var(--ink)}
+.astra-landing-copy p{font-size:clamp(16px,1.35vw,20px);line-height:1.8;margin:0;color:#61574f;word-break:keep-all}
+.astra-landing-hero>img{display:block;width:100%;height:100%;min-height:420px;object-fit:cover}
+.astra-landing-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:0 auto;padding:clamp(35px,6vw,85px) max(24px,6vw);max-width:1250px}
+.astra-landing-facts article{padding-top:20px;border-top:2px solid var(--gold)}
+.astra-landing-facts h2{font-family:"Noto Serif KR",Georgia,serif;font-size:clamp(20px,2vw,28px);margin:0 0 12px;word-break:keep-all}
+.astra-landing-facts p{color:#625951;line-height:1.8;margin:0;font-size:16px;word-break:keep-all}
+.astra-landing-bottom{padding:38px 24px 56px;background:#faf7f2;text-align:center}
+.astra-landing-bottom .astra-cta{margin:4px}
+.menu-wall figcaption .astra-menu-description{font-size:14px;line-height:1.6;word-break:keep-all}
+.menu-cta:focus-visible,.astra-cta:focus-visible,.astra-mobile-actions a:focus-visible,.astra-footer a:focus-visible{outline:3px solid #ca743c;outline-offset:3px}
+.astra-footer{background:#29221e;color:#fff;padding:46px max(24px,6vw) 20px}
+.astra-footer-inner{display:grid;grid-template-columns:.8fr 1.4fr 1fr;gap:34px;max-width:1250px;margin:auto}
+.astra-footer-brand img{width:82px;height:82px;object-fit:contain;background:#fff;border-radius:50%;display:block;margin-bottom:13px}
+.astra-footer-brand p:first-of-type{font-weight:700;letter-spacing:.12em;color:#fff}
+.astra-footer h2{font-size:16px;font-weight:700;margin:0 0 14px;color:#fff;line-height:1.4}
+.astra-footer p,.astra-footer a{font-size:14px;line-height:1.65;color:#e3dbd2;overflow-wrap:anywhere;margin:5px 0}
+.astra-footer a{text-decoration:underline;text-underline-offset:4px}
+.astra-footer-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.astra-footer-bottom{border-top:1px solid #534942;margin:28px auto 0;padding-top:17px;font-size:12px;letter-spacing:.06em;color:#cbbfb3;max-width:1250px}
+.astra-mobile-actions{display:none}
+@media(max-width:1000px){.astra-occasion-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+.home-hero .hero-panel h1{font-size:clamp(27px,7.2vw,42px)}
+.home-hero .hero-panel .astra-hero-tagline{font-size:.78em}
+.home-hero .hero-description{font-size:clamp(14px,4vw,17px)}
+.astra-reservation-hero.reservation-hero{min-height:430px}
+.astra-reservation-actions,.astra-landing-actions{gap:8px}
+.astra-reservation-actions .astra-cta,.astra-landing-actions .astra-cta{flex:1 1 145px}
+.astra-occasion-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.astra-occasion-card{min-height:62px;padding:12px}
+.astra-landing-hero{grid-template-columns:1fr;min-height:auto}
+.astra-landing-copy{padding:38px 24px}
+.astra-landing-hero>img{height:clamp(225px,65vw,360px);min-height:0}
+.astra-landing-facts{grid-template-columns:1fr;gap:24px}
+.astra-footer-inner{grid-template-columns:1fr;gap:28px}
+.astra-footer{padding-bottom:24px}
+body:has(.astra-mobile-actions){padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+.astra-mobile-actions{display:grid;grid-template-columns:1fr 1fr 1.2fr;align-items:stretch;position:fixed;bottom:0;left:0;right:0;background:#fff;box-shadow:0 -3px 18px rgba(0,0,0,.12);padding:7px max(7px,env(safe-area-inset-left,0px)) calc(7px + env(safe-area-inset-bottom,0px)) max(7px,env(safe-area-inset-right,0px));z-index:10000;gap:6px}
+.astra-mobile-actions a{min-width:0;min-height:48px;display:flex;align-items:center;justify-content:center;color:var(--ink);border:1px solid #ded4c8;text-decoration:none;font-size:clamp(12px,3.4vw,14px);font-weight:700;text-align:center;padding:5px 4px;word-break:keep-all}
+.astra-mobile-actions .astra-mobile-book{background:#b94b16;color:white;border-color:#b94b16}
+}
+@media(max-width:340px){.astra-occasion-grid{grid-template-columns:1fr}}
+
+/* First-screen directions, mobile-invitation pattern. */
+.home-hero .astra-home-location{
+  width:min(100%,620px);margin:clamp(22px,3vw,38px) auto 0;padding:18px 22px 20px;
+  background:rgba(27,21,17,.70);border:1px solid rgba(255,255,255,.35);
+  border-radius:4px;text-shadow:none;text-align:center;box-sizing:border-box;backdrop-filter:blur(8px);
+}
+.astra-home-location h2{margin:0 0 6px;font-family:"Pretendard",Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;color:#efc985;line-height:1.35}
+.astra-home-location .astra-location-address{margin:0;color:#fff;font-size:clamp(16px,1.5vw,20px);font-weight:600;line-height:1.5;word-break:keep-all}
+.astra-home-location .astra-location-stations{margin:4px 0 13px;color:#eaded5;font-size:13px;line-height:1.45;word-break:keep-all}
+.astra-map-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.astra-map-link{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:44px;padding:10px 8px;box-sizing:border-box;border:1px solid rgba(255,255,255,.55);border-radius:2px;background:#fff;color:#29221e;text-decoration:none;font-size:13px;font-weight:700;line-height:1.35;word-break:keep-all}
+.astra-map-link:hover,.astra-map-link:focus-visible{color:#8a3d16;background:#fcf5ea;border-color:#d4af70}
+.astra-map-link:focus-visible{outline:3px solid #e6c58a;outline-offset:3px}
+.astra-map-arrow{color:#a36935;font-size:14px}
+@media(max-width:760px){
+  .home-hero .hero-panel{margin-top:0}
+  .home-hero .hero-actions{margin-top:21px}
+  .home-hero .astra-home-location{margin-top:18px;padding:14px 10px 12px}
+  .astra-home-location .astra-location-stations{margin-bottom:11px}
+  .astra-map-links{gap:5px}
+  .astra-map-link{font-size:clamp(11px,3.3vw,13px);padding:7px 4px;min-height:44px;gap:3px}
+  .astra-map-arrow{font-size:12px}
+}
+@media(max-width:340px){
+  .astra-map-arrow{display:none}
+}

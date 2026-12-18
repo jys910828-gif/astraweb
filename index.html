@@ -116,6 +116,7 @@
       }
     </script>
     <meta name="google-site-verification" content="6PO9kEwqkwO_M8DUmZxtdCxX19sp0D1lTO3sXCpSVHo" />
+      <link rel="stylesheet" href="astra-conversion.css?v=20261218-location" />
   </head>
   <body>
     <header class="bobi-header home-header">
@@ -133,13 +134,24 @@
       <section class="home-hero">
         <div class="hero-panel">
           <p class="hero-brand">ASTRA DINING LOUNGE</p>
-          <h1><span class="hero-title-line">아스트라 다이닝 라운지</span><br /><span class="hero-title-line">신논현·강남역 아시안 퓨전 다이닝</span></h1>
-          <p class="hero-description">감각적인 공간과 섬세한 요리가 함께하는<br />강남의 다이닝 라운지</p>
+          <h1><span class="hero-title-line">아스트라 다이닝 라운지</span><span class="hero-title-line astra-hero-tagline">별빛이 머무는 특별한 식사</span></h1>
+          <p class="hero-description">신논현·강남역 아시안 퓨전 다이닝</p>
           <div class="hero-actions" aria-label="ASTRA 주요 이동 링크">
-            <a class="hero-button hero-button-primary" href="astra-reservation.html">예약하기</a>
+            <a href="https://app.catchtable.co.kr/ct/shop/astra" class="hero-button hero-button-primary" data-astra-event="reservation_click" target="_blank" rel="noopener noreferrer" data-ko="실시간 예약" data-en="Book now">실시간 예약</a>
             <a class="hero-button hero-button-secondary" href="astra-menu.html">메뉴 보기</a>
           </div>
-          <p class="hero-meta">LUNCH · DINNER · PRIVATE DINING</p>
+          <section class="astra-home-location" aria-labelledby="home-location-title">
+            <div class="astra-home-location-copy">
+              <h2 id="home-location-title" data-ko="오시는 길" data-en="Find us">오시는 길</h2>
+              <p class="astra-location-address" data-ko="서울 강남구 봉은사로6길 39 지층" data-en="B1, 39 Bongeunsa-ro 6-gil, Gangnam-gu, Seoul">서울 강남구 봉은사로6길 39 지층</p>
+              <p class="astra-location-stations" data-ko="신논현역 · 강남역 사이" data-en="Between Sinnonhyeon &amp; Gangnam stations">신논현역 · 강남역 사이</p>
+            </div>
+            <div class="astra-map-links" role="group" aria-label="지도 앱 선택">
+              <a class="astra-map-link" data-map-provider="naver" data-astra-event="map_click" href="https://map.naver.com/p/entry/place/2091737495" target="_blank" rel="noopener noreferrer"><span data-ko="네이버 지도" data-en="Naver Map">네이버 지도</span><span class="astra-map-arrow" aria-hidden="true">↗</span></a>
+              <a class="astra-map-link" data-map-provider="kakao" data-astra-event="map_click" href="https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%B4%89%EC%9D%80%EC%82%AC%EB%A1%9C6%EA%B8%B8%2039" target="_blank" rel="noopener noreferrer"><span data-ko="카카오맵" data-en="KakaoMap">카카오맵</span><span class="astra-map-arrow" aria-hidden="true">↗</span></a>
+              <a class="astra-map-link" data-map-provider="google" data-astra-event="map_click" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%95%84%EC%8A%A4%ED%8A%B8%EB%9D%BC+%EB%8B%A4%EC%9D%B4%EB%8B%9D+%EB%9D%BC%EC%9A%B4%EC%A7%80+%EC%84%9C%EC%9A%B8+%EA%B0%95%EB%82%A8%EA%B5%AC+%EB%B4%89%EC%9D%80%EC%82%AC%EB%A1%9C6%EA%B8%B8+39&amp;query_place_id=ChIJm5efZgCjfDURFU6HAJDy90k" target="_blank" rel="noopener noreferrer"><span data-ko="구글 지도" data-en="Google Maps">구글 지도</span><span class="astra-map-arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </section>
         </div>
         <a class="home-scroll-cue" href="#about-astra" aria-label="브랜드 소개로 이동"><span></span>Scroll</a>
       </section>
@@ -150,8 +162,8 @@
         </div>
         <div class="home-about-layout">
           <div class="home-about-images">
-            <figure><img src="인테리어사진/5.JPG" alt="탁 트인 ASTRA 메인홀" /></figure>
-            <figure><img src="인테리어사진/4.png" alt="ASTRA의 별빛을 닮은 샹들리에" /></figure>
+            <figure><img src="인테리어사진/5.JPG" alt="탁 트인 ASTRA 메인홀" loading="lazy" decoding="async" /></figure>
+            <figure><img src="인테리어사진/4.png" alt="ASTRA의 별빛을 닮은 샹들리에" loading="lazy" decoding="async" /></figure>
           </div>
           <div class="home-about-copy">
             <p class="home-eyebrow">Our Story</p>
@@ -169,10 +181,10 @@
           <p>간결한 선과 탁 트인 110평의 개방감이 어우러진 모던 다이닝 공간. 소중한 식사부터 최대 60명의 프라이빗 이벤트까지, 모임의 크기와 분위기에 맞는 자리를 준비합니다.</p>
           <a class="home-text-link" href="astra-store.html">Explore The Space</a>
         </div>
-        <figure><img src="인테리어사진/5.JPG" alt="넓고 개방적인 ASTRA 메인홀" /></figure>
+        <figure><img src="인테리어사진/5.JPG" alt="넓고 개방적인 ASTRA 메인홀" loading="lazy" decoding="async" /></figure>
       </section>
       <section class="home-keyword home-keyword-stellar">
-        <figure><img src="인테리어사진/4.png" alt="별빛처럼 빛나는 ASTRA 샹들리에" /></figure>
+        <figure><img src="인테리어사진/4.png" alt="별빛처럼 빛나는 ASTRA 샹들리에" loading="lazy" decoding="async" /></figure>
         <div class="home-keyword-copy">
           <span>02 · Experience</span>
           <h2>LUXURY</h2>
@@ -189,8 +201,9 @@
           <p>이탈리안의 탄탄한 기본 위에 동양적인 풍미와 한국의 식재료를 더했습니다. 익숙하면서도 새롭고, 한 번 더 떠오르는 ASTRA만의 아시안 퓨전입니다.</p>
           <a class="home-text-link" href="astra-menu.html">View Our Menu</a>
         </div>
-        <figure><img src="메뉴사진/메뉴 단체사진.jpg" alt="ASTRA의 다채로운 아시안 퓨전 메뉴" /></figure>
+        <figure><img src="메뉴사진/메뉴 단체사진.jpg" alt="ASTRA의 다채로운 아시안 퓨전 메뉴" loading="lazy" decoding="async" /></figure>
       </section>
+      <section class="astra-occasions" aria-labelledby="occasion-title"><h2 id="occasion-title" data-ko="모임에 맞는 아스트라" data-en="Find your ASTRA occasion">모임에 맞는 아스트라</h2><div class="astra-occasion-grid"><a class="astra-occasion-card" href="astra-wedding-gathering.html"><strong data-ko="청첩장 모임" data-en="Wedding Invitation Gatherings">청첩장 모임</strong><span aria-hidden="true">↗</span></a><a class="astra-occasion-card" href="astra-private-room.html"><strong data-ko="프라이빗룸" data-en="Private Rooms">프라이빗룸</strong><span aria-hidden="true">↗</span></a><a class="astra-occasion-card" href="astra-date-dining.html"><strong data-ko="데이트·소개팅" data-en="Dates &amp; Anniversaries">데이트·소개팅</strong><span aria-hidden="true">↗</span></a><a class="astra-occasion-card" href="astra-private-events.html"><strong data-ko="기업 행사·대관" data-en="Corporate &amp; Private Events">기업 행사·대관</strong><span aria-hidden="true">↗</span></a><a class="astra-occasion-card" href="astra-weekday-lunch.html"><strong data-ko="평일 런치" data-en="Weekday Lunch">평일 런치</strong><span aria-hidden="true">↗</span></a></div></section>
       <section class="home-closing">
         <p>ASTRA DINING LOUNGE</p>
         <h2>별빛이 머무는 곳에서 특별한 한 끼를 만나보세요.</h2>
@@ -200,6 +213,14 @@
         </div>
       </section>
     </main>
-    <script src="astra-language.js?v=20261217-seo"></script>
+    <footer class="astra-footer">
+<div class="astra-footer-inner">
+<div class="astra-footer-brand"><a href="index.html"><img src="logo-outline.png" alt="ASTRA" loading="lazy" decoding="async" /></a><p>ASTRA DINING LOUNGE</p><p data-ko="신논현·강남역 아시안 퓨전 다이닝" data-en="Asian Fusion Dining in Gangnam">신논현·강남역 아시안 퓨전 다이닝</p></div>
+<div><h2><span data-ko="매장 정보" data-en="Visit us">매장 정보</span></h2><p data-ko="서울 강남구 봉은사로6길 39 지층" data-en="B1, 39 Bongeunsa-ro 6-gil, Gangnam-gu, Seoul">서울 강남구 봉은사로6길 39 지층</p><a href="tel:025530306" data-astra-event="phone_click">02-553-0306</a><p data-ko="일~목 11:30–22:00 · 금·토 11:30–23:00" data-en="Sun–Thu 11:30–22:00 · Fri–Sat 11:30–23:00">일~목 11:30–22:00 · 금·토 11:30–23:00</p><p data-ko="브레이크타임 15:00–16:00 · 라스트오더 마감 1시간 전" data-en="Break 15:00–16:00 · Last order 1 hour before close">브레이크타임 15:00–16:00 · 라스트오더 마감 1시간 전</p></div>
+<div><h2><span data-ko="예약 및 방문" data-en="Reservations &amp; directions">예약 및 방문</span></h2><div class="astra-footer-links"><a href="https://app.catchtable.co.kr/ct/shop/astra" data-astra-event="reservation_click" target="_blank" rel="noopener noreferrer" data-ko="캐치테이블" data-en="Catchtable">캐치테이블</a><a href="https://m.place.naver.com/restaurant/2091737495/home" target="_blank" rel="noopener noreferrer" data-ko="네이버 플레이스" data-en="Naver Place">네이버 플레이스</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%95%84%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EB%8B%A4%EC%9D%B4%EB%8B%9D%20%EB%9D%BC%EC%9A%B4%EC%A7%80%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%B4%89%EC%9D%80%EC%82%AC%EB%A1%9C6%EA%B8%B8%2039" target="_blank" rel="noopener noreferrer" data-ko="구글 지도" data-en="Google Maps">구글 지도</a><a href="https://www.instagram.com/astra_gangnam/" target="_blank" rel="noopener noreferrer" data-ko="인스타그램" data-en="Instagram">인스타그램</a><a href="astra-reservation.html" data-ko="예약·대관 안내" data-en="Private events">예약·대관 안내</a></div></div>
+</div><div class="astra-footer-bottom">© ASTRA DINING LOUNGE</div></footer>
+<nav class="astra-mobile-actions" aria-label="Quick actions"><a href="astra-menu.html" data-astra-event="menu_click" data-ko="메뉴 보기" data-en="Menu">메뉴 보기</a><a href="tel:025530306" data-astra-event="phone_click" data-ko="전화 문의" data-en="Call">전화 문의</a><a href="https://app.catchtable.co.kr/ct/shop/astra" class="astra-mobile-book" data-astra-event="reservation_click" target="_blank" rel="noopener noreferrer" data-ko="실시간 예약" data-en="Book now">실시간 예약</a></nav>
+    <script src="astra-language.js?v=20261218"></script>
+      <script src="astra-conversion.js?v=20261218-location" defer></script>
   </body>
 </html>
