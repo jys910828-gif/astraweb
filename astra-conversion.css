@@ -94,3 +94,7 @@ body:has(.astra-mobile-actions){padding-bottom:calc(64px + env(safe-area-inset-b
 @media(max-width:340px){
   .astra-map-arrow{display:none}
 }
+
+
+/* Keep map links independent of legacy hero title typography. */
+.home-hero .hero-panel .astra-map-link span { margin: 0; font-family: inherit; font-size: inherit; line-height: inherit; font-weight: inherit; }
