@@ -30,8 +30,41 @@
       @media(max-width:767px){.menu-categories { flex-wrap:nowrap; justify-content:flex-start; overflow-x:auto; }.menu-categories button{flex:none;}}
     </style>
       <link rel="stylesheet" href="astra-conversion.css?v=20261218-location" />
+
+    <style>
+      /* ASTRA menu: denser photo gallery for easy comparison, scoped to this page. */
+      .astra-menu-page main .menu-catalog{min-height:clamp(235px,26vw,340px);padding:36px max(24px,6vw);justify-content:center}
+      .astra-menu-page .menu-catalog h1{font-size:clamp(50px,7vw,86px);line-height:1;margin:12px 0 0}
+      .astra-menu-page .menu-intro{font-size:15px;line-height:1.55;margin:12px 0 0;word-break:keep-all}
+      .astra-menu-page .menu-categories{gap:8px 22px;padding:14px max(16px,4vw)}
+      .astra-menu-page .menu-categories button{font-size:13px;padding:9px 0}
+      .astra-menu-page main .menu-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:34px 22px;max-width:1536px;width:100%;margin:0 auto;padding:28px max(24px,5vw) 64px;box-sizing:border-box;background:#fff}
+      .astra-menu-page .menu-wall figure,.astra-menu-page .menu-wall figure:nth-child(3n){min-width:0;min-height:0;grid-column:auto;grid-row:auto;margin:0;display:flex;flex-direction:column;overflow:visible;position:relative;background:#fff}
+      .astra-menu-page .menu-wall figure[hidden]{display:none!important}
+      .astra-menu-page .menu-wall figure::after{display:none}
+      .astra-menu-page .menu-wall figure>img,.astra-menu-page .menu-wall .menu-photo-placeholder{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;box-sizing:border-box;overflow:hidden}
+      .astra-menu-page .menu-wall .menu-photo-placeholder{display:grid}
+      .astra-menu-page .menu-wall figure:hover>img{transform:none}
+      .astra-menu-page .menu-wall figcaption{position:static;display:block;padding:12px 0 0;color:var(--ink);text-align:left;min-width:0;overflow-wrap:anywhere}
+      .astra-menu-page .menu-wall figcaption strong{font-family:"Noto Serif KR",serif;font-size:clamp(14px,1.25vw,18px);font-weight:600;line-height:1.45;word-break:keep-all}
+      .astra-menu-page .menu-wall figcaption .menu-price{margin:5px 0 0;font-family:"Pretendard",Arial,sans-serif;font-size:15px;font-weight:500;color:var(--ink);white-space:nowrap}
+      .astra-menu-page .menu-wall figcaption .menu-text-note{font-family:"Pretendard",Arial,sans-serif;font-size:12px;line-height:1.55;margin-top:6px;color:var(--muted);word-break:keep-all}
+      @media(max-width:1023px){.astra-menu-page main .menu-wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:29px 16px;padding-inline:24px}}
+      @media(max-width:620px){
+        .astra-menu-page main .menu-catalog{min-height:190px;padding:26px 18px;justify-content:center}
+        .astra-menu-page .menu-catalog h1{font-size:47px;margin-top:8px}
+        .astra-menu-page .menu-eyebrow{font-size:11px}
+        .astra-menu-page .menu-intro{font-size:13px;margin-top:8px}
+        .astra-menu-page .menu-categories{gap:16px;padding:8px 16px;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto}
+        .astra-menu-page main .menu-wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 12px;padding:16px 16px 40px}
+        .astra-menu-page .menu-wall figcaption{padding-top:9px}
+        .astra-menu-page .menu-wall figcaption strong{font-size:14px;line-height:1.4}
+        .astra-menu-page .menu-wall figcaption .menu-price{font-size:14px}
+        .astra-menu-page .menu-wall figcaption .menu-text-note{font-size:11.5px;line-height:1.5}
+      }
+    </style>
   </head>
-  <body>
+  <body class="astra-menu-page">
     <header class="bobi-header light">
       <a class="bobi-brand" href="index.html"><img src="logo-outline.png" alt="ASTRA" /></a>
       <nav class="bobi-nav" aria-label="주요 메뉴">
