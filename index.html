@@ -344,7 +344,8 @@
       var message = document.getElementById('astra-naver-map-message');
       if (!host || !status || !message) return;
       var started = false, failed = false, timer;
-      function showFailure() {
+      function showFailure(reason) {
+        console.warn('[ASTRA Naver Maps] ' + (typeof reason === 'string' ? reason : 'SDK loading failed'));
         failed = true;
         clearTimeout(timer);
         message.setAttribute('data-ko', '지도를 불러오지 못했습니다.');
@@ -352,7 +353,7 @@
         message.textContent = document.documentElement.lang === 'en' ? 'The map could not be loaded.' : '지도를 불러오지 못했습니다.';
         status.hidden = false;
       }
-      window.navermap_authFailure = showFailure;
+      window.navermap_authFailure = function () { showFailure('Naver Maps API authentication failed. Check the Web Dynamic Map application and allowed Web service URL.'); };
       window.initAstraNaverMap = function () {
         if (failed) return;
         try {
@@ -376,17 +377,19 @@
           clearTimeout(timer);
           status.hidden = true;
         } catch (error) {
-          showFailure();
+          console.warn('[ASTRA Naver Maps] Initialization error:', error);
+          showFailure('Map initialization failed');
         }
       };
       function loadMap() {
         if (started) return;
         started = true;
-        timer = setTimeout(showFailure, 15000);
+        timer = setTimeout(function () { showFailure('SDK response timed out'); }, 20000);
         var script = document.createElement('script');
-        script.src = 'https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=6zs7e5orgv&callback=initAstraNaverMap';
+        script.src = 'https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=6zs7e5orgv';
         script.async = true;
-        script.onerror = showFailure;
+        script.onload = window.initAstraNaverMap;
+        script.onerror = function () { showFailure('SDK script request failed'); };
         document.head.appendChild(script);
       }
       if ('IntersectionObserver' in window) {
