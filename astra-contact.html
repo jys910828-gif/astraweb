@@ -22,8 +22,50 @@
     <link rel="icon" type="image/png" href="logo-outline.png" />
     <link rel="stylesheet" href="astra.css" />
       <link rel="stylesheet" href="astra-conversion.css?v=20261218-location" />
+    <style>
+      .astra-contact-with-map .contact-page{min-height:0;padding:clamp(42px,5vw,70px) max(24px,6vw) clamp(48px,6vw,80px)}
+      .astra-contact-with-map .contact-page .section-title{margin-bottom:30px}
+      .astra-contact-with-map .contact-page>h1{font-size:clamp(33px,4.4vw,58px);line-height:1.18}
+      .astra-contact-grid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(28px,4vw,60px);align-items:start;margin-top:clamp(26px,3vw,44px)}
+      .astra-contact-grid .contact-details{min-width:0}
+      .astra-contact-grid .contact-details dl{margin:0;max-width:none}
+      .astra-contact-grid .contact-details dl>div{grid-template-columns:90px minmax(0,1fr);gap:14px;padding:17px 0;align-items:start}
+      .astra-contact-grid .contact-details dt{font-size:16px;line-height:1.6}
+      .astra-contact-grid .contact-details dd{font-size:15px;line-height:1.65;overflow-wrap:anywhere;white-space:normal}
+      .astra-contact-map{min-width:0}
+      .astra-contact-map .astra-map-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}
+      .astra-contact-map h2{font-size:clamp(25px,2.5vw,36px);line-height:1.2;margin:0}
+      .astra-contact-map .astra-map-heading p{font-size:13px;color:var(--muted);margin:6px 0 0;word-break:keep-all;line-height:1.5}
+      .astra-contact-map .astra-editorial-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid var(--ink);font-size:13px;font-weight:600;line-height:1.4;word-break:keep-all;text-align:center}
+      .astra-contact-map .astra-editorial-button:hover,.astra-contact-map .astra-editorial-button:focus-visible{color:#fff;background:var(--ink)}
+      .astra-naver-map-frame{position:relative;display:block;width:100%;height:clamp(340px,34vw,460px);border:1px solid var(--line);background:#f3efe9;overflow:hidden}
+      #astra-naver-map{width:100%;height:100%}
+      #astra-naver-map img{max-width:none;object-fit:initial}
+      .astra-naver-map-status{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:12px;padding:24px;background:#f3efe9;color:var(--ink);text-align:center;z-index:1}
+      .astra-naver-map-status[hidden]{display:none}
+      .astra-naver-map-status p{margin:0;font-size:14px;line-height:1.6}
+      .astra-naver-map-status a,.astra-naver-map-noscript a{color:var(--ink);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+      .astra-naver-map-noscript{position:absolute;inset:auto 0 0;text-align:center;padding:12px;background:#fff;z-index:2}
+      .astra-naver-map-label{padding:10px 15px;color:#222;background:#fff;font:13px/1.45 Arial,sans-serif;white-space:nowrap}
+      .astra-naver-map-label strong{display:block;font-size:14px;margin-bottom:2px}
+      .astra-home-map-caption{display:flex;justify-content:flex-end;padding-top:10px;font-size:13px;line-height:1.5}
+      .astra-home-map-caption a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;padding:8px 0;min-height:44px}
+      @media(max-width:900px){
+        .astra-contact-grid{grid-template-columns:1fr;gap:32px}
+        .astra-contact-grid .contact-details dl>div{grid-template-columns:90px minmax(0,1fr)}
+      }
+      @media(max-width:620px){
+        .astra-contact-with-map .contact-page{padding:36px 18px 46px}
+        .astra-contact-grid{margin-top:24px;gap:28px}
+        .astra-contact-grid .contact-details dl>div{grid-template-columns:72px minmax(0,1fr);gap:10px;padding:13px 0}
+        .astra-contact-grid .contact-details dt,.astra-contact-grid .contact-details dd{font-size:14px}
+        .astra-contact-map .astra-map-heading{align-items:flex-start;flex-wrap:wrap}
+        .astra-contact-map .astra-editorial-button{padding:8px 13px}
+        .astra-naver-map-frame{height:320px}
+      }
+    </style>
   </head>
-  <body>
+  <body class="astra-contact-with-map">
     <header class="bobi-header light">
       <a class="bobi-brand" href="index.html"><img src="logo-outline.png" alt="ASTRA" /></a>
       <nav class="bobi-nav" aria-label="주요 메뉴">
@@ -39,6 +81,8 @@
       <section class="contact-page">
         <div class="section-title"><p>CONTACT</p><span></span></div>
         <h1>별빛이 머무는 자리에서 만나요</h1>
+        <div class="astra-contact-grid">
+          <div class="contact-details">
         <dl>
           <div><dt>주소</dt><dd>서울시 강남구 봉은사로6길 39 지층 아스트라</dd></div>
           <div><dt>전화</dt><dd><a href="tel:025530306">02-553-0306</a></dd></div>
@@ -52,6 +96,19 @@ Daily break 15:00–16:00">일~목 11:30–22:00 (라스트오더 21:00)
 금·토 11:30–23:00 (라스트오더 22:00)
 매일 브레이크타임 15:00–16:00</dd></div>
         </dl>
+          </div>
+          <div class="astra-contact-map" id="visit-astra" role="region" aria-label="아스트라 오시는 길 · Visit ASTRA">
+        <div class="astra-map-heading"><div><h2 data-ko="오시는 길" data-en="Location">오시는 길</h2><p data-ko="신논현역 · 강남역 사이" data-en="Between Sinnonhyeon and Gangnam stations">신논현역 · 강남역 사이</p></div><a class="astra-editorial-button" href="https://map.naver.com/p/directions/-/3zjL85,2AJmZD,%EC%95%84%EC%8A%A4%ED%8A%B8%EB%9D%BC,2091737495,PLACE_POI/-/transit" target="_blank" rel="noopener noreferrer" data-astra-event="map_click" data-map-provider="naver" data-ko="네이버 지도 길찾기 ↗" data-en="Naver Map ↗">네이버 지도 길찾기 ↗</a></div>
+        <div class="astra-naver-map-frame">
+          <div id="astra-naver-map" role="region" aria-label="네이버 지도 · 아스트라 다이닝 라운지 위치"></div>
+          <div id="astra-naver-map-status" class="astra-naver-map-status" role="status"><p id="astra-naver-map-message" data-ko="네이버 지도를 불러오는 중입니다." data-en="Loading Naver Map…">네이버 지도를 불러오는 중입니다.</p><a href="https://map.naver.com/p/entry/place/2091737495" target="_blank" rel="noopener noreferrer" data-astra-event="map_click" data-map-provider="naver" data-ko="네이버 지도에서 열기 ↗" data-en="Open in Naver Map ↗">네이버 지도에서 열기 ↗</a></div>
+          <noscript><p class="astra-naver-map-noscript"><a href="https://map.naver.com/p/entry/place/2091737495" target="_blank" rel="noopener noreferrer">네이버 지도에서 위치 확인하기 ↗</a></p></noscript>
+        </div>
+        <div class="astra-home-map-caption">
+          <a href="https://map.naver.com/p/entry/place/2091737495" data-map-provider="naver" data-astra-event="map_click" target="_blank" rel="noopener noreferrer" data-ko="네이버 지도에서 열기 ↗" data-en="Open in Naver Map ↗">네이버 지도에서 열기 ↗</a>
+        </div>
+          </div>
+        </div>
       </section>
     </main>
     <footer class="astra-footer">
@@ -61,6 +118,71 @@ Daily break 15:00–16:00">일~목 11:30–22:00 (라스트오더 21:00)
 <div><h2><span data-ko="예약 및 방문" data-en="Reservations &amp; directions">예약 및 방문</span></h2><div class="astra-footer-links"><a href="https://app.catchtable.co.kr/ct/shop/astra" data-astra-event="reservation_click" target="_blank" rel="noopener noreferrer" data-ko="캐치테이블" data-en="Catchtable">캐치테이블</a><a href="https://m.place.naver.com/restaurant/2091737495/home" target="_blank" rel="noopener noreferrer" data-ko="네이버 플레이스" data-en="Naver Place">네이버 플레이스</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%95%84%EC%8A%A4%ED%8A%B8%EB%9D%BC%20%EB%8B%A4%EC%9D%B4%EB%8B%9D%20%EB%9D%BC%EC%9A%B4%EC%A7%80%20%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EB%B4%89%EC%9D%80%EC%82%AC%EB%A1%9C6%EA%B8%B8%2039" target="_blank" rel="noopener noreferrer" data-ko="구글 지도" data-en="Google Maps">구글 지도</a><a href="https://www.instagram.com/astra_gangnam/" target="_blank" rel="noopener noreferrer" data-ko="인스타그램" data-en="Instagram">인스타그램</a><a href="astra-reservation.html" data-ko="예약·대관 안내" data-en="Private events">예약·대관 안내</a></div></div>
 </div><div class="astra-footer-bottom">© ASTRA DINING LOUNGE</div></footer>
 <nav class="astra-mobile-actions" aria-label="Quick actions"><a href="astra-menu.html" data-astra-event="menu_click" data-ko="메뉴 보기" data-en="Menu">메뉴 보기</a><a href="tel:025530306" data-astra-event="phone_click" data-ko="전화 문의" data-en="Call">전화 문의</a><a href="https://app.catchtable.co.kr/ct/shop/astra" class="astra-mobile-book" data-astra-event="reservation_click" target="_blank" rel="noopener noreferrer" data-ko="실시간 예약" data-en="Book now">실시간 예약</a></nav>
+    <script>
+    (function () {
+      var host = document.getElementById('astra-naver-map');
+      var status = document.getElementById('astra-naver-map-status');
+      var message = document.getElementById('astra-naver-map-message');
+      if (!host || !status || !message) return;
+      var started = false, failed = false, timer;
+      function showFailure(reason) {
+        console.warn('[ASTRA Naver Maps] ' + (typeof reason === 'string' ? reason : 'SDK loading failed'));
+        failed = true;
+        clearTimeout(timer);
+        message.setAttribute('data-ko', '지도를 불러오지 못했습니다.');
+        message.setAttribute('data-en', 'The map could not be loaded.');
+        message.textContent = document.documentElement.lang === 'en' ? 'The map could not be loaded.' : '지도를 불러오지 못했습니다.';
+        status.hidden = false;
+      }
+      window.navermap_authFailure = function () { showFailure('Naver Maps API authentication failed. Check the Web Dynamic Map application and allowed Web service URL.'); };
+      window.initAstraNaverMap = function () {
+        if (failed) return;
+        try {
+          var maps = window.naver.maps;
+          var position = new maps.LatLng(37.50267, 127.02798);
+          var map = new maps.Map(host, {
+            center: position, zoom: 17, scrollWheel: false, draggable: true,
+            pinchZoom: true, zoomControl: true,
+            zoomControlOptions: { position: maps.Position.TOP_RIGHT },
+            scaleControl: true, mapDataControl: true
+          });
+          var marker = new maps.Marker({ position: position, map: map, title: '아스트라 ASTRA DINING LOUNGE' });
+          var info = new maps.InfoWindow({
+            content: '<div class="astra-naver-map-label"><strong>아스트라 · ASTRA DINING LOUNGE</strong>서울 강남구 봉은사로6길 39 지층</div>',
+            borderColor: '#c7c1b8', borderWidth: 1, backgroundColor: '#fff'
+          });
+          info.open(map, marker);
+          maps.Event.addListener(marker, 'click', function () {
+            if (info.getMap()) info.close(); else info.open(map, marker);
+          });
+          clearTimeout(timer);
+          status.hidden = true;
+        } catch (error) {
+          console.warn('[ASTRA Naver Maps] Initialization error:', error);
+          showFailure('Map initialization failed');
+        }
+      };
+      function loadMap() {
+        if (started) return;
+        started = true;
+        timer = setTimeout(function () { showFailure('SDK response timed out'); }, 20000);
+        var script = document.createElement('script');
+        script.src = 'https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=6zs7e5orgv';
+        script.async = true;
+        script.onload = window.initAstraNaverMap;
+        script.onerror = function () { showFailure('SDK script request failed'); };
+        document.head.appendChild(script);
+      }
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          if (entries.some(function (entry) { return entry.isIntersecting; })) {
+            observer.disconnect(); loadMap();
+          }
+        }, { rootMargin: '300px' });
+        observer.observe(host);
+      } else loadMap();
+    })();
+    </script>
     <script src="astra-language.js?v=20261218"></script>
       <script src="astra-conversion.js?v=20261218-location" defer></script>
   </body>
