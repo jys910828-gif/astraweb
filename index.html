@@ -144,15 +144,6 @@
       .astra-portrait-scroll::after{content:"";width:11px;height:11px;border-right:1px solid #fff;border-bottom:1px solid #fff;transform:rotate(45deg);margin-bottom:5px}
       .astra-editorial-inner{width:min(1160px,calc(100% - 80px));margin:0 auto}
       .astra-editorial-home section:not(.astra-portrait){padding:0}
-      .astra-visit-summary{background:#fff}
-      .astra-visit-facts{margin:0;display:grid;grid-template-columns:1.4fr .9fr 1fr 1fr;padding:36px 0;border-bottom:1px solid var(--home-line)}
-      .astra-visit-facts div{padding:4px 24px;border-left:1px solid var(--home-line);min-width:0}
-      .astra-visit-facts div:first-child{padding-left:0;border:0}
-      .astra-visit-facts div:last-child{padding-right:0}
-      .astra-visit-facts dt,.astra-detail-label{margin:0 0 12px;color:var(--home-accent);font-size:12px;letter-spacing:.12em;font-weight:650;text-transform:uppercase;line-height:1.4}
-      .astra-visit-facts dd{margin:0;line-height:1.65;font-size:15px;word-break:keep-all;font-weight:500}
-      .astra-visit-facts dd > span{display:block}
-      .astra-visit-facts small{display:block;color:var(--home-muted);font-size:13px;font-weight:400;margin-top:4px}
       .astra-text-action{display:inline-flex;align-items:center;gap:6px;color:var(--home-ink);font-size:14px;font-weight:600;border-bottom:1px solid var(--home-accent);padding-bottom:3px;margin-top:6px}
 
       .astra-editorial-home main h2{font-family:"Cormorant Garamond","Noto Serif KR",serif;font-weight:500;margin:0 0 17px;line-height:1.2;font-size:clamp(30px,3.6vw,48px);letter-spacing:0}
@@ -164,8 +155,8 @@
 
 
       .astra-editorial-home .astra-brand-overview{background:var(--home-ivory);border-block:1px solid #eee9e2}
-      .astra-brand-overview .astra-editorial-inner{padding:60px 0 64px}
-      .astra-overview-intro{max-width:100%;margin-bottom:32px}
+      .astra-brand-overview .astra-editorial-inner{padding:48px 0 50px}
+      .astra-overview-intro{max-width:100%;margin-bottom:28px}
       .astra-editorial-home .astra-overview-intro h2{font-size:clamp(32px,4vw,52px);text-wrap:balance}
       .astra-overview-intro p{max-width:760px;color:var(--home-muted);line-height:1.75;word-break:keep-all;font-size:16px;margin:0}
       .astra-overview-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
@@ -173,6 +164,7 @@
       .astra-overview-columns h3{font-size:26px;line-height:1.2;margin:0 0 12px}
       .astra-overview-columns strong{display:block;font-size:16px;font-weight:600;word-break:keep-all;margin-bottom:10px}
       .astra-overview-columns p{font-size:14px;color:var(--home-muted);line-height:1.75;word-break:keep-all;margin:0}
+      .astra-overview-two-lines span{display:block}
 
 
 
@@ -204,8 +196,6 @@
         .astra-editorial-home .bobi-nav a{padding:7px 0}
         .astra-portrait{min-height:clamp(500px,75svh,660px);padding:55px 28px}
         .astra-editorial-inner{width:calc(100% - 48px)}
-        .astra-visit-facts{grid-template-columns:1fr 1fr;gap:24px 0;padding:28px 0}
-        .astra-visit-facts div:nth-child(3){padding-left:0;border:0}
 
       }
       @media(max-width:620px){
@@ -225,11 +215,6 @@
         .astra-editorial-button{padding:11px 17px;font-size:12.5px}
         .astra-portrait-scroll{right:24px;bottom:12px;font-size:10px}
         .astra-editorial-inner{width:calc(100% - 36px)}
-        .astra-visit-facts{padding:24px 0;gap:20px 0}
-        .astra-visit-facts div{padding:0 10px 0 15px}
-        .astra-visit-facts dt{font-size:11px;margin-bottom:7px}
-        .astra-visit-facts dd{font-size:14px}
-        .astra-visit-facts small{font-size:12px}
 
         .astra-brand-overview .astra-editorial-inner{padding:38px 0 42px}
         .astra-overview-columns{grid-template-columns:1fr;gap:22px}
@@ -273,24 +258,13 @@
         <div class="astra-editorial-inner">
           <div class="astra-overview-intro">
             <h2 id="astra-story-heading" data-ko="도심의 소란이 한 걸음 물러나는 자리" data-en="Where the city takes a step back">도심의 소란이 한 걸음 물러나는 자리</h2>
-            <p data-ko="소개팅이나 데이트에는 둘만의 저녁을, 청첩장 모임에는 친구들과 나누는 식사를. 아스트라는 신논현·강남역 사이에서 모임의 분위기에 맞는 자리를 준비합니다." data-en="Dinner for two on a first date, or a meal with friends to share wedding invitations. ASTRA offers tables for different occasions near Sinnonhyeon and Gangnam stations.">소개팅이나 데이트에는 둘만의 저녁을, 청첩장 모임에는 친구들과 나누는 식사를. 아스트라는 신논현·강남역 사이에서 모임의 분위기에 맞는 자리를 준비합니다.</p>
+            <p class="astra-overview-two-lines"><span data-ko="신논현·강남역 사이, 도심 속 여유로운 다이닝." data-en="A relaxed dining retreat near Sinnonhyeon and Gangnam.">신논현·강남역 사이, 도심 속 여유로운 다이닝.</span><span data-ko="소중한 만남을 위한 특별한 시간을 준비합니다." data-en="A special setting for the moments that matter.">소중한 만남을 위한 특별한 시간을 준비합니다.</span></p>
           </div>
           <div class="astra-overview-columns">
-            <article><h3>Space</h3><strong data-ko="도심의 감각을 담은 여유로운 공간" data-en="An open, modern setting">도심의 감각을 담은 여유로운 공간</strong><p data-ko="간결한 선과 110평의 개방감이 어우러진 모던 다이닝. 소중한 식사부터 최대 60명의 프라이빗 이벤트까지, 모임에 맞는 자리를 준비합니다." data-en="Clean lines and the openness of 110 pyeong. From intimate meals to private events for up to 60 guests.">간결한 선과 110평의 개방감이 어우러진 모던 다이닝. 소중한 식사부터 최대 60명의 프라이빗 이벤트까지, 모임에 맞는 자리를 준비합니다.</p><a class="astra-text-action" href="astra-store.html" data-ko="공간 둘러보기 ↗" data-en="Explore the space ↗">공간 둘러보기 ↗</a></article>
-            <article><h3>Experience</h3><strong data-ko="별빛 아래 완성되는 프리미엄 다이닝" data-en="An evening under starlight">별빛 아래 완성되는 프리미엄 다이닝</strong><p data-ko="은은한 샹들리에와 섬세한 서비스가 평범한 저녁을 특별한 장면으로 바꿉니다. 과하지 않으면서도 품격 있게 머무는 아스트라를 경험해 보세요." data-en="Soft chandelier light and thoughtful service turn an ordinary evening into a memorable occasion.">은은한 샹들리에와 섬세한 서비스가 평범한 저녁을 특별한 장면으로 바꿉니다. 과하지 않으면서도 품격 있게 머무는 아스트라를 경험해 보세요.</p><a class="astra-text-action" href="astra-story.html" data-ko="브랜드 스토리 ↗" data-en="Our story ↗">브랜드 스토리 ↗</a></article>
-            <article><h3>Cuisine</h3><strong data-ko="익숙함 너머의 특별함을 담은 한 접시" data-en="A distinctive Asian fusion cuisine">익숙함 너머의 특별함을 담은 한 접시</strong><p data-ko="이탈리안의 탄탄한 기본 위에 동양적인 풍미와 한국의 식재료를 더했습니다. 익숙하면서도 새롭고, 한 번 더 떠오르는 아스트라만의 아시안 퓨전입니다." data-en="Italian fundamentals meet Asian flavors and Korean ingredients — familiar yet new, and worth remembering.">이탈리안의 탄탄한 기본 위에 동양적인 풍미와 한국의 식재료를 더했습니다. 익숙하면서도 새롭고, 한 번 더 떠오르는 아스트라만의 아시안 퓨전입니다.</p><a class="astra-text-action" href="astra-menu.html" data-ko="메뉴 둘러보기 ↗" data-en="Explore our menu ↗">메뉴 둘러보기 ↗</a></article>
+            <article><h3>Space</h3><strong data-ko="도심의 감각을 담은 여유로운 공간" data-en="An open, modern setting">도심의 감각을 담은 여유로운 공간</strong><p class="astra-overview-two-lines"><span data-ko="110평의 개방적인 모던 다이닝." data-en="A spacious, modern dining lounge.">110평의 개방적인 모던 다이닝.</span><span data-ko="식사와 프라이빗 모임을 한곳에서." data-en="For intimate meals and private gatherings.">식사와 프라이빗 모임을 한곳에서.</span></p><a class="astra-text-action" href="astra-store.html" data-ko="공간 둘러보기 ↗" data-en="Explore the space ↗">공간 둘러보기 ↗</a></article>
+            <article><h3>Experience</h3><strong data-ko="별빛 아래 완성되는 프리미엄 다이닝" data-en="An evening under starlight">별빛 아래 완성되는 프리미엄 다이닝</strong><p class="astra-overview-two-lines"><span data-ko="은은한 샹들리에와 세심한 서비스." data-en="Soft chandelier light and attentive service.">은은한 샹들리에와 세심한 서비스.</span><span data-ko="일상 속 특별한 식사 경험." data-en="An extraordinary moment in the everyday.">일상 속 특별한 식사 경험.</span></p><a class="astra-text-action" href="astra-story.html" data-ko="브랜드 스토리 ↗" data-en="Our story ↗">브랜드 스토리 ↗</a></article>
+            <article><h3>Cuisine</h3><strong data-ko="익숙함 너머의 특별함을 담은 한 접시" data-en="A distinctive Asian fusion cuisine">익숙함 너머의 특별함을 담은 한 접시</strong><p class="astra-overview-two-lines"><span data-ko="이탈리안의 기본에 동양의 풍미를 더해" data-en="Italian foundations meet Asian flavors.">이탈리안의 기본에 동양의 풍미를 더해</span><span data-ko="한국의 식재료로 완성한 아시안 퓨전." data-en="Asian fusion with Korean ingredients.">한국의 식재료로 완성한 아시안 퓨전.</span></p><a class="astra-text-action" href="astra-menu.html" data-ko="메뉴 둘러보기 ↗" data-en="Explore our menu ↗">메뉴 둘러보기 ↗</a></article>
           </div>
-        </div>
-      </section>
-      <section class="astra-visit-summary" id="visit-summary" aria-label="아스트라 매장 안내">
-        <div class="astra-editorial-inner">
-          <dl class="astra-visit-facts">
-            <div><dt>LOCATION</dt><dd><span data-ko="서울 강남구 봉은사로6길 39 지층" data-en="B1, 39 Bongeunsa-ro 6-gil, Gangnam-gu, Seoul">서울 강남구 봉은사로6길 39 지층</span><small data-ko="신논현역 · 강남역 사이" data-en="Sinnonhyeon · Gangnam">신논현역 · 강남역 사이</small><a href="#visit-astra" class="astra-text-action" data-ko="오시는 길 ↗" data-en="Directions ↗">오시는 길 ↗</a></dd></div>
-            <div><dt>INQUIRY</dt><dd><a href="tel:025530306" data-astra-event="phone_click">02-553-0306</a><small><a href="astra-contact.html" data-ko="문의 및 매장 정보" data-en="Contact information">문의 및 매장 정보</a></small></dd></div>
-            <div><dt>SPACE</dt><dd><span data-ko="110평 · 최대 60명 대관" data-en="110 pyeong · Events up to 60">110평 · 최대 60명 대관</span><small data-ko="메인홀 · 프라이빗룸" data-en="Main hall · Private rooms">메인홀 · 프라이빗룸</small></dd></div>
-            <div><dt>MENU</dt><dd><span data-ko="아시안 퓨전 다이닝" data-en="Asian Fusion Dining">아시안 퓨전 다이닝</span><a href="astra-menu.html" class="astra-text-action" data-ko="메뉴 자세히 보기 ↗" data-en="Explore the menu ↗">메뉴 자세히 보기 ↗</a></dd></div>
-          </dl>
-
         </div>
       </section>
       <section class="astra-home-map" id="visit-astra" aria-label="아스트라 오시는 길 · Visit ASTRA">
