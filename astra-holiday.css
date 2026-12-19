@@ -1,0 +1,37 @@
+/* ASTRA | Christmas season — removable visual layer */
+:root{--holiday-green:#19392f;--holiday-dark:#172e26;--holiday-wine:#80383d;--holiday-gold:#c9aa73;--holiday-paper:#fbf8f2;--holiday-soft:#f4efe4}
+.astra-holiday-banner{position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(15px,4vw,56px);min-height:38px;padding:7px 16px;background:radial-gradient(ellipse at 20% 0,rgba(201,170,115,.17),transparent 42%),radial-gradient(ellipse at 80% 100%,rgba(201,170,115,.14),transparent 40%),linear-gradient(110deg,#17362b,#244638 50%,#17362b);border-block:1px solid #aa8d53;color:#f7e7c5;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:19px;line-height:1.25;letter-spacing:.13em;text-align:center}
+.astra-holiday-star{font-family:Georgia,serif;color:#d6b77a;font-size:16px;line-height:1}
+.astra-holiday-star::before,.astra-holiday-star::after{content:"·";display:inline-block;color:#b79556;margin-inline:6px;font-size:13px}
+.bobi-header.light,.astra-about-page .bobi-header.light{background:#fffcf6;border-bottom-color:#e8dabd}
+.bobi-header.light .bobi-nav a:hover,.bobi-header.light .bobi-nav a:focus-visible,.bobi-header.light .bobi-nav a[aria-current="page"]{color:var(--holiday-wine)}
+.bobi-header.light .bobi-nav a::after{border-color:var(--holiday-wine)}
+.language-switch button.is-active,.astra-about-page .global-language-switch button.is-active{color:var(--holiday-wine)}
+.astra-about-page{--about-accent:var(--holiday-wine);--about-sand:#f5f0e7;--about-line:#dfcfb1}
+.astra-about-opening{background:linear-gradient(180deg,#fffcf6 0,#fff 540px)}
+.astra-about-masthead h1{color:var(--holiday-green)}
+.astra-about-hero{outline:1px solid #ae905d;outline-offset:5px}
+.astra-about-main .astra-about-kicker{color:var(--holiday-wine)}
+.astra-about-chapters{border-block-color:#e1d3b8}
+.astra-about-chapter-copy h2,.astra-contact-details-heading h2,.astra-contact-map h2{color:var(--holiday-green)}
+.astra-about-link,.astra-home-map-caption a{border-color:#a88a56}
+.astra-editorial-button,.astra-contact-map .astra-editorial-button{border-color:var(--holiday-green);color:var(--holiday-green)}
+.astra-editorial-button:hover,.astra-editorial-button:focus-visible,.astra-contact-map .astra-editorial-button:hover,.astra-contact-map .astra-editorial-button:focus-visible{background:var(--holiday-green);border-color:var(--holiday-green);color:#fff}
+.astra-cta.primary,.astra-mobile-actions .astra-mobile-book{background:var(--holiday-wine);border-color:var(--holiday-wine);color:#fff}
+.astra-cta.primary:hover,.astra-cta.primary:focus-visible{background:#60252b;border-color:#60252b}
+.astra-cta.secondary:hover,.astra-occasion-card:hover,.astra-occasion-card:focus-visible{border-color:var(--holiday-wine);color:var(--holiday-wine)}
+.astra-occasions,.astra-landing-bottom{background:var(--holiday-paper)}
+.reservation-list-heading p,.astra-landing-kicker{color:var(--holiday-wine)}
+.astra-footer,.astra-about-page .astra-footer{background:var(--holiday-dark);border-top:2px solid var(--holiday-gold)}
+.astra-footer h2{color:#f2dfba}
+.astra-footer p,.astra-footer a{color:#eadfcb}
+.astra-footer a:hover,.astra-footer a:focus-visible{color:#fff2d5}
+.astra-footer-bottom{border-top-color:rgba(201,170,115,.38);color:#deceb1}
+.astra-footer-info .astra-footer-contact{margin:4px 0;line-height:1.55}
+.astra-footer-info .astra-footer-contact a{display:inline-block}
+.review-page{background:var(--holiday-paper)}
+.review-page .review-masthead{background:#fffdf8;border-bottom-color:#d8c7a5}
+.review-page .review-kicker,.review-page .review-arrow{color:var(--holiday-wine)}
+.review-page .review-link:hover,.review-page .review-link:focus-visible{background:#f6eee5;border-color:var(--holiday-wine)}
+@media(max-width:620px){.astra-holiday-banner{min-height:32px;padding:5px 12px;font-size:17px;letter-spacing:.1em;gap:16px}.astra-holiday-star{font-size:13px}.astra-about-hero{outline-offset:3px}}
+
