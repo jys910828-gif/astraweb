@@ -311,14 +311,14 @@
       .signature-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:clamp(18px,3vw,34px)}
       .signature-heading h2{margin:0}
       .signature-heading .astra-about-link{margin:0;white-space:nowrap}
-      .signature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(15px,3vw,42px)}
-      .signature-grid figure{margin:0;min-width:0}
+      .signature-grid{display:grid;--gap:clamp(15px,3vw,42px);grid-auto-flow:column;grid-auto-columns:calc((100% - var(--gap))/2);gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+      .signature-grid figure{scroll-snap-align:start;margin:0;min-width:0}
       .signature-grid img{display:block;width:100%;height:auto;aspect-ratio:1.5;object-fit:contain;background:#f6f3ee}
       .signature-grid figcaption{margin:14px 0 0;font:500 clamp(16px,1.6vw,23px)/1.5 "Noto Serif KR",Georgia,serif;color:#302b25;word-break:keep-all}
       @media(max-width:620px){.signature-grid img{aspect-ratio:1}.signature-grid figcaption{margin-top:10px}.signature-heading .astra-about-link{font-size:13px}}
     </style>
-<link rel="stylesheet" href="astra-navigation.css?v=1">
-</head>
+<link rel="stylesheet" href="astra-navigation.css?v=2">
+<style>.astra-signatures{min-width:0}.signature-grid{position:relative}.dish-controls{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.dish-controls button{width:44px;height:44px;border:1px solid #aa987b;border-radius:50%;background:white;color:#443829;cursor:pointer;font-size:20px}.dish-controls button:disabled{opacity:.35;cursor:default}@media(max-width:620px){.signature-grid{grid-auto-columns:82%}}</style></head>
   <body class="astra-about-page">
     <header id="astra-site-header" class="bobi-header light">
       <a class="bobi-brand" href="index.html"><img src="logo-outline.png" alt="ASTRA" /></a>
@@ -352,10 +352,15 @@
       <section class="astra-about-chapters" aria-label="아스트라의 요리와 공간">
         <div class="astra-about-wrap">
           <article class="astra-signatures"><div class="signature-heading"><h2  data-ko="대표 메뉴" data-en="Signature dishes">대표 메뉴</h2><a class="astra-about-link" href="astra-menu.html" data-ko="전체 메뉴 보기" data-en="View menu">전체 메뉴 보기</a></div>
-<div class="signature-grid">
+<div class="signature-grid" id="signature-dishes" tabindex="0" aria-label="대표 메뉴 사진">
 <figure><img src="메뉴사진/문어 파스타(리가토니).PNG" alt="문어 리가토니" width="2000" height="2000" loading="lazy" decoding="async" /><figcaption  data-ko="문어 리가토니" data-en="Octopus Rigatoni">문어 리가토니</figcaption></figure>
 <figure><img src="메뉴사진/와규 보섭살 스테이크.PNG" alt="와규 보섭살 스테이크" width="2000" height="2000" loading="lazy" decoding="async" /><figcaption  data-ko="와규 보섭살 스테이크" data-en="Wagyu Rump Steak">와규 보섭살 스테이크</figcaption></figure>
-</div></article>
+<figure><img src="메뉴사진/프레쉬 잠봉 피자.PNG" alt="프레쉬 잠봉 피자" loading="lazy" decoding="async"><figcaption data-ko="프레쉬 잠봉 피자" data-en="Fresh Jambon Pizza">프레쉬 잠봉 피자</figcaption></figure>
+<figure><img src="메뉴사진/astra-naver-12.webp" alt="트러플 파케리" loading="lazy" decoding="async"><figcaption data-ko="트러플 파케리" data-en="Truffle Paccheri">트러플 파케리</figcaption></figure>
+<figure><img src="메뉴사진/들기름 미역 리조또.PNG" alt="들기름 미역 리조또" loading="lazy" decoding="async"><figcaption data-ko="들기름 미역 리조또" data-en="Perilla Seaweed Risotto">들기름 미역 리조또</figcaption></figure>
+<figure><img src="메뉴사진/안키모 라구 파스타.PNG" alt="안키모 라구 파스타" loading="lazy" decoding="async"><figcaption data-ko="안키모 라구 파스타" data-en="Ankimo Ragu Pasta">안키모 라구 파스타</figcaption></figure>
+<figure><img src="메뉴사진/트러플 비스포크피자.PNG" alt="트러플 비스마르크 피자" loading="lazy" decoding="async"><figcaption data-ko="트러플 비스마르크 피자" data-en="Truffle Bismarck Pizza">트러플 비스마르크 피자</figcaption></figure>
+</div><div class="dish-controls"><button aria-controls="signature-dishes" aria-label="이전 메뉴" disabled>←</button><button aria-controls="signature-dishes" aria-label="다음 메뉴">→</button></div></article>
           <article class="astra-about-chapter astra-about-chapter-reverse astra-space-chapter">
             <figure class="astra-about-chapter-photo astra-about-space-photo">
               <img src="인테리어사진/2.jpeg" alt="아스트라 메인홀의 샹들리에와 여유로운 테이블 공간" loading="lazy" decoding="async" width="3024" height="4032" />
@@ -458,7 +463,20 @@
     </script>
     <script src="astra-language.js?v=20261220"></script>
       <script src="astra-conversion.js?v=20261218-location" defer></script>
-  </body>
+  <script>
+(function(){
+ const rail=document.getElementById('signature-dishes');
+ const [prev,next]=document.querySelectorAll('.dish-controls button');
+ function refresh(){prev.disabled=rail.scrollLeft<=2;next.disabled=rail.scrollWidth-rail.clientWidth-rail.scrollLeft<=2}
+ function step(direction){
+   const stride=rail.children[1].offsetLeft-rail.children[0].offsetLeft;
+   const pos=rail.scrollLeft/stride;
+   const index=direction>0?Math.floor(pos+.01)+1:Math.ceil(pos-.01)-1;
+   rail.scrollTo({left:index*stride,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+ }
+ prev.onclick=()=>step(-1);next.onclick=()=>step(1);
+ rail.addEventListener('scroll',refresh,{passive:true});window.addEventListener('resize',refresh);refresh();
+})();</script></body>
 </html>
 
 

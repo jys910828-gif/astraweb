@@ -23,3 +23,10 @@
   #astra-site-header .bobi-brand img {width:56px}
   #astra-site-header .bobi-nav {gap:2px 12px;font-size:12px;letter-spacing:.01em}
 }
+
+/* Shared pointer, keyboard and selected states for the primary navigation. */
+#astra-site-header .bobi-nav a {padding-inline:6px;line-height:1.4;border-radius:0;-webkit-tap-highlight-color:transparent}
+#astra-site-header .bobi-nav a:is(:hover,:focus-visible,:active,[aria-current]) {color:#6a5132;background-color:#f4efe7;text-decoration:none}
+#astra-site-header .bobi-nav a[aria-current] {box-shadow:inset 0 -2px #8c7854}
+#astra-site-header .bobi-nav a:active {background-color:#e8dfd1}
+@media(max-width:620px){#astra-site-header .bobi-nav{column-gap:6px}#astra-site-header .bobi-nav a{padding-inline:3px}}
