@@ -64,9 +64,10 @@
       }
     </style>
 
+<link rel="stylesheet" href="astra-navigation.css?v=1">
 </head>
   <body class="astra-menu-page">
-    <header class="bobi-header light">
+    <header id="astra-site-header" class="bobi-header light">
       <a class="bobi-brand" href="index.html"><img src="logo-outline.png" alt="ASTRA" /></a>
       <nav class="bobi-nav" aria-label="주요 메뉴">
         <a href="astra-story.html">About</a>
@@ -181,7 +182,7 @@
       const selectedCategory = [...categoryButtons].find(button => button.dataset.filter === requestedCategory);
       if (selectedCategory) selectedCategory.click();
     </script>
-    <script src="astra-language.js?v=20261218"></script>
+    <script src="astra-language.js?v=20261220"></script>
       <script src="astra-conversion.js?v=20261218-location" defer></script>
   </body>
 </html>
